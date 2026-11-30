@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.0.0](https://github.com/nytamin/contour-shuttle/compare/v0.1.3...v1.0.0) (2026-11-30)
+
+### Bug Fixes
+
+- **webhid:** ignore unrelated device disconnects ([8157aaa](https://github.com/nytamin/contour-shuttle/commit/8157aaa75d6e81725819efaca6a041005256aa79))
+
 ## [0.1.3](https://github.com/nytamin/contour-shuttle/compare/v0.1.1...v0.1.3) (2025-09-28)
 
 **Note:** Version bump only for package shuttle-webhid

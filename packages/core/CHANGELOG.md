@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.0.0](https://github.com/nytamin/contour-shuttle/compare/v0.1.3...v1.0.0) (2026-11-30)
+
+### Bug Fixes
+
+- treat null interface as catch-all ([efafbbf](https://github.com/nytamin/contour-shuttle/commit/efafbbff375319627215d313cb6873e31c9e37bd))
+
 ## [0.1.3](https://github.com/nytamin/contour-shuttle/compare/v0.1.1...v0.1.3) (2025-09-28)
 
 ### Bug Fixes
